@@ -105,4 +105,4 @@ review is also on GitHub, as the comment at `review_comment_url`.
 
 ---
 
-*Generated from AgentLoom's authoring rules `b1cfb5d7a075`.*
+*Generated from AgentLoom's authoring rules `673205138c9a`.*

@@ -3,8 +3,8 @@ name: agentloom
 description: File work for AgentLoom correctly from the IDE — resolver-ready GitHub issues, dependency-ordered issue batches, roadmap tasks in .seed-engine/roadmap.yml, and manual-blocker resolutions — checked by a deterministic validator before anything is filed or pushed. Use when the user asks to file, queue, plan or hand work to AgentLoom or Seed-Engine, to put something on the roadmap, to pin or park a roadmap task, to complete a BLK-* blocker, or to check a hand-written issue or roadmap edit before pushing.
 compatibility: Needs Python 3.10+ with PyYAML and ruamel.yaml, git, and the GitHub CLI (gh) for filing issues. Works offline with no AgentLoom credentials; the optional AgentLoom MCP server adds the live authoring context and your user id.
 metadata:
-  kit_version: "2026.11.25"
-  built_for_rules_fingerprint: "b1cfb5d7a0752596ab06ba40198d8abf2a110689b4c095f9680ac3a2cef56e88"
+  kit_version: "2026.11.30"
+  built_for_rules_fingerprint: "673205138c9a08711a1ac527557785ef08fa112c0d4ecad89cc2db16cb1c1e69"
 ---
 
 # AgentLoom
@@ -46,7 +46,7 @@ with a Markdown copy to read.
 
 ## Staying current
 
-This is AgentLoom kit `2026.11.25`. `get_authoring_context` returns the
+This is AgentLoom kit `2026.11.30`. `get_authoring_context` returns the
 current version as `kit_version`, and the server's instructions name it. If
 yours is older, these instructions may be out of date: tell the user how to
 update (the validator prints the steps) and to run `/reload-plugins` or start
@@ -241,7 +241,7 @@ or `validate.py blocker <BLK-id>`. Add `--json` for machine-readable findings
 
 ## Exit codes and the platform's rules
 
-This kit was built from AgentLoom's authoring rules `b1cfb5d7a0752596ab06ba40198d8abf2a110689b4c095f9680ac3a2cef56e88`
+This kit was built from AgentLoom's authoring rules `673205138c9a08711a1ac527557785ef08fa112c0d4ecad89cc2db16cb1c1e69`
 (`scripts/authoring-rules.json`, `rules_fingerprint`). Some checks depend on
 the engine the platform runs: the tech-skill pool, the `scheduling` / `tags`
 grammar, the label root. Unconfirmed against the platform, those results are

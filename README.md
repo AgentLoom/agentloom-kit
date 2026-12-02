@@ -8,8 +8,8 @@ resolutions, checked by a deterministic validator before anything is filed or
 pushed. Your agent files with your own `gh` and `git`; no AgentLoom credentials
 are needed.
 
-Kit version **`2026.11.25`**, built from AgentLoom's authoring rules
-`b1cfb5d7a0752596ab06ba40198d8abf2a110689b4c095f9680ac3a2cef56e88`. The kit's release tag equals the kit version: the date
+Kit version **`2026.11.30`**, built from AgentLoom's authoring rules
+`673205138c9a08711a1ac527557785ef08fa112c0d4ecad89cc2db16cb1c1e69`. The kit's release tag equals the kit version: the date
 of the change (`YYYY.M.D`, or `YYYY.M.D.N` for a second release that day). The
 kit is tied to the rules it enforces, not to an engine pin: an engine upgrade
 that changes no authoring rule needs no new kit.
@@ -129,3 +129,10 @@ sha256sum -c SHA256SUMS
 This repository is generated from AgentLoom's authoring rules, assistant
 references and kit templates, and released on every change to them; changes
 made here are overwritten by the next release.
+
+## License
+
+The kit is licensed under the [Apache License 2.0](LICENSE). Copyright 2026
+AgentLoom Ltd; see [NOTICE](NOTICE). The license covers the files in this
+repository only. The AgentLoom service and the engine it runs on are
+proprietary.

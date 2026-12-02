@@ -132,4 +132,4 @@ New run → Generate backlog → tag scope `user-generated`.
 
 ---
 
-*Generated from AgentLoom's authoring rules `b1cfb5d7a075`.*
+*Generated from AgentLoom's authoring rules `673205138c9a`.*

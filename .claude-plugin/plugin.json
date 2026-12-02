@@ -1,6 +1,6 @@
 {
   "name": "agentloom",
-  "version": "2026.11.25",
+  "version": "2026.11.30",
   "description": "Author AgentLoom issues, issue batches, roadmap tasks and blocker resolutions from your own agent, validated before you push.",
   "author": {
     "name": "AgentLoom",
@@ -8,6 +8,7 @@
   },
   "homepage": "https://agent-loom.com",
   "repository": "https://github.com/AgentLoom/agentloom-kit",
+  "license": "Apache-2.0",
   "keywords": [
     "agentloom",
     "seed-engine",

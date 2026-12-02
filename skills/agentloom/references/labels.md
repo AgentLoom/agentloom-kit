@@ -59,4 +59,4 @@ Any other `se:` label is outside the authoring scheme and is rejected.
 
 ---
 
-*Generated from AgentLoom's authoring rules `b1cfb5d7a075`.*
+*Generated from AgentLoom's authoring rules `673205138c9a`.*

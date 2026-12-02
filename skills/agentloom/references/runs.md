@@ -43,4 +43,4 @@ For anything else about a run, `search_docs` finds the help center page.
 
 ---
 
-*Generated from AgentLoom's authoring rules `b1cfb5d7a075`.*
+*Generated from AgentLoom's authoring rules `673205138c9a`.*

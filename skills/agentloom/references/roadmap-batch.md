@@ -34,4 +34,4 @@ decomposition, then add the next batch against the real ids already committed.
 
 ---
 
-*Generated from AgentLoom's authoring rules `b1cfb5d7a075`.*
+*Generated from AgentLoom's authoring rules `673205138c9a`.*
